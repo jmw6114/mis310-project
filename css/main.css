@@ -44,28 +44,29 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
+/* Responsive Video */
+.video-box{
+    max-width: 700px;
+    margin: 15px auto;
+}
 
 
 /* Image Container */
 .container_img {
     display: flex;
     flex-wrap: wrap;
-    height: auto;
+    gap: 20px;
     background-color: #0c0c0c;
     border: 1px solid #333333;
     justify-content: center;
-    align-items: center;
+    padding: 20px;
+    margin: 20px 0;
 }
 .container_img div {
-    display: grid;
-    grid-template-columns: auto;
     background-color: #1a1919;
-    width: 45%;
-    margin: 10px;
-    padding: 10px;
-    font-size: 30px;
-    justify-content: center;
-    align-items: center;
+    border: 1px solid #333333;
+    width: 47%;
+    padding: 15px;
 }
 .container_img div h2 {
     height: 30px;
@@ -101,13 +102,11 @@ nav ul li a:hover {
 
 /* Headings & Text Styles */
 .big_heading {
-    display: flex;
-    align-items: center;
     font-style: italic;
-    margin: 1%;
-    padding: 2%;
+    margin: 25px auto 15px;
+    padding: 10px 20px;
     border: 1px solid #333333;
-    max-width: 20%;
+    width: fit-content;
 }
 
 /* urban legends form */
