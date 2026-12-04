@@ -120,6 +120,29 @@ form {
     display: block;
 }
 
+/* Legends by Region*/
+.region-links {
+    margin: 15px 0;
+}
+.region-links a {
+    color: #E3E899;
+    margin: 0 10px;
+    font-weight: bold;
+}
+.region-section {
+    margin: 25px auto;
+    padding: 20px;
+    border: 1px solid #333333;
+    background-color: #0c0c0c;
+    max-width: 900px;
+}
+.legend-card {
+    background-color: #1a1919;
+    border: 1px solid #333333;
+    margin: 15px 0;
+    padding: 15px;
+    text-align: left;
+}
 
 
 /* Media Queries (Responsive Adjustments) */
